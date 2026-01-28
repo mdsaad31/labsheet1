@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-public class GFG{
+public class saadcollab{
     
     public static void main(String[] args){
         
